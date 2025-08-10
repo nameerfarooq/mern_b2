@@ -1,0 +1,32 @@
+.box_1 {
+  width: 150px;
+  height: 150px;
+  background-color: red;
+  margin: 50px;
+  padding: 20px;
+  position: relative;
+}
+.box_4 {
+  width: 150px;
+  height: 150px;
+  background-color: orange;
+  margin: 50px;
+  padding: 20px;
+  position: relative;
+  top: 200px;
+}
+.box_2 {
+  width: 100px;
+  height: 100px;
+  background-color: burlywood;
+  margin: auto;
+}
+.box_3 {
+  width: 30px;
+  height: 30px;
+  background-color: yellow;
+  border-radius: 100px;
+  top: -10px;
+  right: -10px;
+  position: absolute;
+}
